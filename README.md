@@ -73,9 +73,9 @@ const aruna = {
 
 <div align="center">
 
-| Frontend & Mobile | Backend & Database | Tools & Design |
+| Frontend, Desktop & Mobile | Backend & Database | Tools, Testing & Design |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,js,tailwind,html,css&theme=dark&perline=4" alt="Frontend & Mobile Stack" /> | <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,mysql,postgres&theme=dark&perline=3" alt="Backend & Database Stack" /> | <img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark&perline=2" alt="Tools & Design Stack" /> |
+| <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,tauri,ts,js,tailwind,html,css&theme=dark&perline=5" alt="Frontend, Desktop & Mobile Stack" /> | <img src="https://skillicons.dev/icons?i=rust,laravel,php,nodejs,express,mysql,postgres,sqlite&theme=dark&perline=4" alt="Backend & Database Stack" /> | <img src="https://skillicons.dev/icons?i=git,github,githubactions,pnpm,vite,vitest,figma,vscode&theme=dark&perline=4" alt="Tools, Testing & Design Stack" /> |
 
 </div>
 
