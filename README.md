@@ -116,15 +116,15 @@ Cross-platform mobile platform connecting students and lecturers with smart meet
 <td width="33%" valign="top">
 
 <p align="center">
-  <a href="https://arunafajar-portfolio.vercel.app/projects/voltrans.html" target="_blank">
-    <img src="./assets/poster-voltrans.jpg" alt="Voltrans EV Rental Platform" width="100%" />
+  <a href="https://github.com/fajar288/Subs-Slayer" target="_blank">
+    <img src="./assets/subsslayer-poster.png" alt="SubsSlayer Local-First Guard" width="100%" />
   </a>
 </p>
 
-### Voltrans · EV Rental
-Sustainable electric vehicle rental web app featuring multi-criteria fleet filtering, transparent pricing, and seamless booking history.
+### SubsSlayer · Local-First Guard
+Local-first desktop app & browser extension that detects forgotten trials, silent price hikes, and vendor dark patterns using an encrypted SQLCipher vault.
 
-`PHP` · `Laravel` · `DaisyUI`
+`Rust` · `Tauri v2` · `TypeScript`
 
 </td>
 </tr>
